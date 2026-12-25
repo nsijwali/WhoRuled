@@ -19,12 +19,12 @@
   },
   "dependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/react": "7.1.10",
+    "@astrojs/react": "7.1.11",
     "@fontsource/im-fell-english": "5.3.1",
     "@fontsource/silkscreen": "5.3.1",
     "@fontsource/special-elite": "5.3.1",
     "@fontsource/vt323": "5.3.1",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "d3-geo": "3.1.2",
     "d3-selection": "3.0.1",
     "d3-zoom": "3.0.1",
@@ -46,12 +46,12 @@
     "@types/topojson-server": "3.0.4",
     "@types/topojson-specification": "1.0.5",
     "eslint": "10.17.0",
-    "mapshaper": "0.8.23",
-    "playwright-core": "1.66.0",
+    "mapshaper": "0.8.31",
+    "playwright-core": "1.66.1",
     "topojson-server": "3.0.1",
     "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0",
+    "typescript-eslint": "8.77.0",
     "vitest": "5.1.2"
   }
 }
