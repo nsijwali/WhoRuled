@@ -46,7 +46,7 @@
     "@types/topojson-server": "3.0.4",
     "@types/topojson-specification": "1.0.5",
     "eslint": "10.17.0",
-    "mapshaper": "0.8.31",
+    "mapshaper": "0.8.37",
     "playwright-core": "1.66.1",
     "topojson-server": "3.0.1",
     "tsx": "4.23.16",
